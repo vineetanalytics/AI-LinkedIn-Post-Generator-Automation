@@ -10,6 +10,7 @@ credentials.json
 # n8n files
 .n8n/
 database.sqlite
+*-with-credentials.json
 
 # Logs
 *.log
