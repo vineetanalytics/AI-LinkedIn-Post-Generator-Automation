@@ -1,36 +1,45 @@
 # 🤖 AI LinkedIn Post Generator Automation
 
-An AI-powered LinkedIn content automation workflow built using **n8n** and **Google Gemini AI**.
+An AI-powered LinkedIn content automation workflow built using **n8n, Google Gemini AI, LinkedIn API, and Google Sheets**.
 
-This automation creates, improves, formats, and publishes LinkedIn posts automatically. It uses AI to generate professional content, create hashtags, attach images, publish on LinkedIn, and update the content tracking sheet.
+This automation creates, improves, formats, and publishes LinkedIn posts automatically. It uses AI to generate professional content, create hashtags, attach images, publish posts on LinkedIn, and update content tracking status.
 
 ---
 
 ## 🚀 Overview
 
-Creating consistent LinkedIn content manually takes time.
+Creating consistent LinkedIn content manually requires time and effort.
 
-This project automates the complete content creation and publishing process by combining AI and workflow automation.
+This project automates the complete LinkedIn content creation and publishing process by combining **AI + Workflow Automation**.
 
-The system takes daily topics from a Google Sheets content calendar, generates a LinkedIn post using Gemini AI, optimizes the content, and publishes it automatically.
+The system:
 
----
-
-## ✨ Features
-
-- ✅ Automated daily LinkedIn posting
-- ✅ AI-generated LinkedIn content
-- ✅ AI-powered content improvement
-- ✅ Automatic hashtag generation
-- ✅ Mobile-friendly post formatting
-- ✅ Image attachment automation
-- ✅ LinkedIn API integration
-- ✅ Google Sheets content calendar integration
-- ✅ Automatic posting status update
+- Takes daily topics from a Google Sheets content calendar
+- Generates LinkedIn posts using Google Gemini AI
+- Improves content quality and readability
+- Generates relevant hashtags
+- Formats posts for LinkedIn
+- Adds images automatically
+- Publishes posts through LinkedIn API
+- Updates posting status automatically
 
 ---
 
-## 🛠️ Tech Stack
+# ✨ Features
+
+✅ Automated daily LinkedIn posting  
+✅ AI-generated LinkedIn content  
+✅ AI-powered content improvement  
+✅ Automatic hashtag generation  
+✅ Mobile-friendly post formatting  
+✅ Image attachment automation  
+✅ LinkedIn API integration  
+✅ Google Sheets content calendar integration  
+✅ Automatic posting status update  
+
+---
+
+# 🛠️ Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -42,39 +51,39 @@ The system takes daily topics from a Google Sheets content calendar, generates a
 
 ---
 
-## 🔄 Workflow Architecture
+# 🔄 Workflow Architecture
 
 ```
 Daily Schedule Trigger
-↓
+        ↓
 Google Sheets Content Calendar
-↓
+        ↓
 Filter Today's Topic
-↓
+        ↓
 Generate LinkedIn Post (Gemini AI)
-↓
+        ↓
 Review & Improve Caption
-↓
+        ↓
 Generate LinkedIn Hashtags
-↓
+        ↓
 Format Final LinkedIn Post
-↓
+        ↓
 Download Image from Google Drive
-↓
+        ↓
 Publish Post on LinkedIn
-↓
+        ↓
 Update Content Status in Google Sheets
 ```
 
 ---
 
-## ⚙️ How It Works
+# ⚙️ How It Works
 
-### 1. Content Calendar
+## 1. Content Calendar
 
 Topics are managed through Google Sheets.
 
-The sheet contains:
+The content calendar contains:
 
 - Date
 - Topic
@@ -85,9 +94,9 @@ The automation checks the current date and selects the scheduled topic.
 
 ---
 
-### 2. AI Post Generation
+## 2. AI Post Generation
 
-Google Gemini AI generates a LinkedIn post based on the selected topic.
+Google Gemini AI generates LinkedIn posts based on the selected topic.
 
 The AI creates:
 
@@ -98,9 +107,9 @@ The AI creates:
 
 ---
 
-### 3. AI Content Improvement
+## 3. AI Content Improvement
 
-The generated post is reviewed and improved using AI.
+The generated post is improved using AI.
 
 The improvement process focuses on:
 
@@ -111,21 +120,57 @@ The improvement process focuses on:
 
 ---
 
-### 4. Hashtag Generation
+## 4. Hashtag Generation
 
-AI creates relevant LinkedIn hashtags based on the post topic and target audience.
+AI generates relevant LinkedIn hashtags based on:
+
+- Post topic
+- Target audience
+- Industry relevance
 
 ---
 
-### 5. Automatic Publishing
+## 5. Automatic Publishing
 
-The final post and image are automatically published on LinkedIn using LinkedIn API integration.
+The final post with image is automatically published on LinkedIn using LinkedIn API integration.
 
 After publishing, the Google Sheet status is updated automatically.
 
 ---
 
-## 🎯 Use Cases
+# 📸 Workflow Preview
+
+## n8n Workflow
+
+![Workflow Preview](screenshots/workflow.png)
+
+
+## LinkedIn Post Output
+
+![LinkedIn Post](screenshots/linkedin-post.png)
+
+---
+
+# 📁 Project Structure
+
+```
+AI-LinkedIn-Post-Generator-Automation
+│
+├── workflow
+│   └── AI-LinkedIn-Post-Generator.json
+│
+├── screenshots
+│   ├── workflow.png
+│   └── linkedin-post.png
+│
+├── .gitignore
+│
+└── README.md
+```
+
+---
+
+# 🎯 Use Cases
 
 - Personal branding automation
 - LinkedIn content management
@@ -135,7 +180,7 @@ After publishing, the Google Sheet status is updated automatically.
 
 ---
 
-## 🔮 Future Improvements
+# 🔮 Future Improvements
 
 - AI-powered trending topic research
 - Automatic monthly content planning
@@ -145,23 +190,17 @@ After publishing, the Google Sheet status is updated automatically.
 
 ---
 
-## 📸 Workflow Preview
-
-(Add your n8n workflow screenshot here)
-
----
-
-## 👨‍💻 Author
+# 👨‍💻 Author
 
 **Vineet Shukla**
 
 Aspiring Data Analyst | AI Automation Enthusiast
 
-LinkedIn:
+LinkedIn:  
 https://www.linkedin.com/in/vineetshukla1206
 
 ---
 
-## ⭐ Project Goal
+# ⭐ Project Goal
 
 The goal of this project is to demonstrate how AI and automation can reduce repetitive tasks and create a complete automated content publishing system.
